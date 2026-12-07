@@ -1,0 +1,20 @@
+{
+  "name": "django_db_file_storage",
+  "package": "django-db-file-storage",
+  "version": "1.0.0",
+  "title": "مكتبة django_db_file_storage — مكتبة db_file_storage للغة APL للغة APL",
+  "description": "مكتبة db_file_storage للغة APL. كلمات عربية للغة APL تلف حزمة db_file_storage.",
+  "entry": "django_db_file_storage_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-db-file-storage"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_db_file_storage"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_db_file_storage"
+}
